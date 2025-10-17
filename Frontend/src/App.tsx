@@ -1,22 +1,17 @@
 import { useState } from 'react'
 import './styles/App.css'
+import Button from './components/button'
+import HomePageTitle from './components/TItle'
 
 function App() {
 
   return (
     <>
       <div className='relative w-full h-full'>
-        <div className='absolute top-[10%] flex justify-center content-center title w-full h-20 hover:text-red-600 text-center '>
-          <h1 className='text-4xl text-white'>
-            <span>有</span>
-            <span>什</span>
-            <span>麼</span>
-            <span>想</span>
-            <span>說</span>
-            <span>的</span>
-            <span>話</span>
-            <span>?</span>
-          </h1>
+        <HomePageTitle />
+        <div className='buttonList absolute top-[20%] left-[750px] gap-[50px]  flex  justify-center content-center w-[400px] h-[70px] '>
+          <Button btnName={"我要寫信"} />
+          <Button btnName={"我要回信"} />
         </div>
       </div>
 
